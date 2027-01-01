@@ -13,7 +13,7 @@ Pug de Plume is a home for stories told under more than one name. Each pen name 
 ### Authors
 
 - **[Delphine Ashby](https://pugplume.github.io/delphine-ashby/)**: romantic fantasy, *Divinations*
-- **[Leon Kessler](https://pugplume.github.io/leon-kessler/)**: military science fiction, *Derivations*
+- **[Leon Kessler](https://pugplume.github.io/leon-kessler/)**: space opera and science fiction adventure, *Derivations*
 
 More names to come.
 
